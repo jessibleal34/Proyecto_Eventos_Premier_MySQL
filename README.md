@@ -35,11 +35,22 @@ Esta operación calcula un total de $476.000.
 
 La función `verificar_disponibilidad` recibe el identificador del salón, la fecha y hora de inicio y la fecha y hora de finalización. La función devuelve `1` cuando el salón está disponible y `0` cuando existe una reserva que ocupa ese horario. Un ejemplo de uso es:
 
+
 `SELECT verificar_disponibilidad(1, '2026-08-25 08:00:00', '2026-08-25 12:00:00');`
+
+<p align="center">
+  <img src="img/consulta_de _salones.png" width="400">
+</p>
+
 
 ## Triggers
 
 El sistema utiliza tres triggers principales. El trigger `actualizar_estado_salon_trigger` se ejecuta automáticamente después de registrar una nueva reserva y cambia el estado del salón a "Ocupado". El trigger `liberar_salon_trigger` se ejecuta después de eliminar una reserva y cambia nuevamente el estado del salón a "Disponible". El trigger `auditoria_precios_trigger` se ejecuta cuando se modifica el precio por hora de un salón y registra automáticamente el usuario, la fecha del cambio, el precio anterior y el nuevo precio. Para realizar esta auditoría se utilizan las palabras clave `OLD` y `NEW`, que permiten acceder a los valores anteriores y nuevos de los registros.
+
+<p align="center">
+  <img src="img/Trigger_precios.png" width="400">
+</p>
+
 
 ## Vista
 
@@ -47,13 +58,27 @@ El proyecto cuenta con la vista `vista_resumen_reservas`, la cual permite consul
 
 `SELECT * FROM vista_resumen_reservas;`
 
+<p align="center">
+  <img src="img/vista de reservas .png" width="400">
+</p>
+
+
 ## Consultas SQL
 
 Se implementaron diferentes consultas para obtener información útil del sistema. Entre ellas se encuentra la consulta de reservas realizadas dentro de un rango de fechas utilizando `BETWEEN`, la consulta de salones que tienen una capacidad mayor a determinada cantidad de personas y que se encuentran disponibles, y la consulta de clientes corporativos que han realizado más de tres reservas utilizando `COUNT`, `GROUP BY` y `HAVING`. También se utilizan conceptos como `JOIN`, subconsultas y funciones de agregación para analizar la información almacenada.
 
+<p align="center">
+  <img src="img/Reservas_between.png" width="400">
+</p>
+
+
 ## Usuarios y permisos
 
 El sistema cuenta con dos usuarios de ejemplo para controlar el acceso a la base de datos. El usuario `admin_eventos` tiene todos los privilegios sobre la base de datos `eventos_premier`, por lo que puede consultar, insertar, actualizar y eliminar información, además de crear y modificar objetos de la base de datos. El usuario `consulta_eventos` solamente tiene permiso `SELECT`, por lo que puede consultar la información de la base de datos, pero no puede insertar, actualizar ni eliminar registros.
+<p align="center">
+  <img src="img/Creacion_User_Permisos.png" width="400">
+</p>
+
 
 ## Organización de los archivos
 
