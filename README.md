@@ -29,7 +29,7 @@ El sistema cuenta con dos funciones principales. La función `calcular_total_res
 Esta operación calcula un total de $476.000.
 
 <p align="center">
-  <img src="img/Total_Reservas.png.png" width="400">
+  <img src="img/Total_Reservas.png" width="400">
 </p>
 
 
