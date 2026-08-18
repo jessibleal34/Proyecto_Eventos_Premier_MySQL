@@ -28,6 +28,11 @@ El sistema cuenta con dos funciones principales. La función `calcular_total_res
 
 Esta operación calcula un total de $476.000.
 
+<p align="center">
+  <img src="img/Total_Reservas.png.png" width="400">
+</p>
+
+
 La función `verificar_disponibilidad` recibe el identificador del salón, la fecha y hora de inicio y la fecha y hora de finalización. La función devuelve `1` cuando el salón está disponible y `0` cuando existe una reserva que ocupa ese horario. Un ejemplo de uso es:
 
 `SELECT verificar_disponibilidad(1, '2026-08-25 08:00:00', '2026-08-25 12:00:00');`
