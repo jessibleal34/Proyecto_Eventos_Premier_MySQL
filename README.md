@@ -20,6 +20,15 @@ La tabla `salones` almacena la información de cada salón, incluyendo su nombre
 
 Las relaciones principales del sistema permiten que un cliente pueda realizar varias reservas, que un salón pueda tener varias reservas en diferentes fechas y que una reserva pueda tener uno o varios pagos. Estas relaciones se implementan mediante llaves primarias y llaves foráneas.
 
+## Modelo Entidad-Relación
+
+El siguiente diagrama representa la estructura de la base de datos de Eventos Premier S.A.S., mostrando las entidades principales, sus atributos y las relaciones entre ellas.
+
+<p align="center">
+  <img src="img/Captura de pantalla 2026-08-19 120337.png" width="400">
+</p>
+
+
 ## Funciones
 
 El sistema cuenta con dos funciones principales. La función `calcular_total_reserva` recibe el precio por hora y la cantidad de horas y devuelve el valor total de la reserva incluyendo el IVA del 19%. Por ejemplo:
